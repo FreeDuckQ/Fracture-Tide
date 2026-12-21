@@ -1,0 +1,313 @@
+FRACTURE TIDE     KITE-07 Pilot's Guide     0.90
+
+Press F8 in menus, flight or missions to switch between English and
+Simplified Chinese. The main and pause menus also offer Language.
+The game remembers your choice. Open Settings from the main or pause
+menu. Click a row or use Left and Right to change it. Up and Down move
+between rows. Esc returns. Settings are saved separately from the journey.
+The --silent option starts the game with audio disabled.
+
+MENUS AND SOUNDS
+
+The larger, brighter name is selected. Use the arrow keys and Enter,
+or click a name. On the flight controls page, arrows change mode and
+Tab moves between Done and Key bindings. Click Fine or Full directly.
+The ship illustration changes with the mode. The preview is independent of
+the current attitude.
+
+Two rising notes confirm route engagement. A buzz means the route
+has disconnected. Three short notes request manual control. Approach
+starts with two short descending notes.
+One sustained tone follows a normal landing. Two falling notes confirm
+delivery. A warning may interrupt routine tones. The game synthesizes
+all alerts.
+
+SETTINGS
+
+Master, Flight alerts and Flybys each have four levels from mute
+through 35, 70 and 100 percent.
+
+Own exhaust, Traffic exhaust, Lights & motion and Blowing snow each
+have Off, Reduced and Full settings. Select View drone or View freighter
+to inspect the jets. These settings leave traffic and weather physics
+unchanged. The black hole is a sky effect and does not alter gravity.
+
+Navigation defaults to Route & bearing. The overhead pointer shows
+the direct distance and direction to the destination. The white course
+follows your plotted altitude and turns. Small vanes point along the
+planned flight. No course appears until you plot a valid route. Choose
+Bearing to keep only the destination pointer, or Off to hide both.
+F still toggles the separate short-term motion forecast.
+
+QUICK PRACTICE
+
+Choose Flight training, then Relay practice. This is a separate exercise
+that leaves the journey save intact. Use the center display to find the
+three offsets. Z enlarges the receiver. Press R to start the exercise
+again. See EAST FLATS below for the capture limits.
+
+FIRST DELIVERY
+
+  1. Choose New journey. Press M for the brief and Z for the chart.
+  2. Click between West Cape Mine and Rift Drill to add a waypoint.
+     Check minimum clearance and the altitude profile. Right-click to undo.
+  3. Press B to compare the three curves. Click a row to check it.
+     Enter or Fly route starts real-time flight. During cruise, Enter
+     cycles through 1x, 3x and 9x. The simulation still runs at 120 Hz.
+     Hold Space to take over and brake. Esc offers Replot course.
+
+Practice locally around a station. Deliveries depart from its pad and
+follow your charted route. Progress saves on arrival, after loading the
+core and after boarding. A new journey replaces your previous save at
+Rift Drill. Free flight and Flight training leave your journey intact.
+
+LANDING AND LOCAL JOBS
+
+Choose Free flight. Over the West Cape pad, select Land or press L.
+You can also hold Page Down with guard enabled. Release it to stop
+a guarded descent in Stabilize. A custom binding for L takes priority.
+For a manual touchdown, aim at the center with the wings level. Keep
+sink rate below 1.55 m/s and sideways speed below 1.1 m/s. Fast impacts
+end the flight. A glancing hit can leave you sliding along a surface.
+
+Moving white lights mark the approach. Steady amber lights confirm
+that the clamps have closed. The station refuels the ship. Press M or
+click Dispatch, then Accept cargo. Each of the 13 pads has a different
+load and receiver. Heavier cargo reduces available acceleration and
+lengthens the stop. A charted flight releases the clamps and lands at
+the receiving station. For a hand-flown departure, hold Page Up.
+Delivery requires touchdown. The next job appears at the receiving pad.
+Local manifests and the delivery count last for this free-flight session.
+
+LOCAL FLIGHT
+
+  Shift             Hold to increase throttle from zero to full in 1.5 s.
+  Ctrl              Hold to reduce throttle from full to zero in 1 s.
+                    Release either key to keep the setting. At zero,
+                    the engine cuts out and the ship coasts.
+  Space             Cut thrust immediately. Hold to brake in all directions.
+  W, S              Pitch down, up
+  A, D              Roll left, right
+  Q, E              Yaw left, right
+
+Translation follows the ship in either view. On compact Mac keyboards,
+use Fn with the up or down arrow for Page Up or Page Down. Ordinary
+arrows move along the nose. Use Y and H if the keyboard intercepts Fn.
+
+  Page Up, Page Down     Rise, descend      Also Y, H
+  Home, End              Left, right        Also left, right arrows
+  Up, down arrows        Forward, back      Also I, K
+
+  C                 Switch exterior and cockpit views
+  Tab               Open the systems wheel, or click the ship outside
+  F                 Predict two seconds of flight at current inputs
+  V                 Toggle local ray tracing
+  R                 Return to station
+  Esc               Pause or resume
+
+Press F to project the next two seconds onto the windscreen. White marks
+are half a second apart. A red prediction warns of guard braking. STOP
+estimates braking distance under ideal conditions. The forecast holds
+your current inputs and samples guard intervention at 60 Hz.
+
+FLIGHT CONTROLS
+
+Press J or choose Flight controls in the main or pause menu. In local
+flight, click the lower left attitude indicator in overhead view or
+choose Controls on the systems wheel. T cycles through four modes.
+
+  Stabilize    Use near a pad. Stops rotation and cancels released
+               translation thrust drift. Main engine momentum remains.
+  Flight       Use for canyon turns. Also damps sideways, vertical
+               and backward drift relative to the nose.
+  Manual       Use to practise free rotation. Counter both rotation
+               and translation yourself. Guard is independent.
+  Assist       Use to look around while coasting. Rotation stops on
+               release and translation persists.
+
+X switches translation thrust between Fine and Full. G toggles terrain
+guard. It brakes for obstacles when possible. Allow room to stop.
+
+Press F1 in flight or choose Key bindings in Flight controls. Click a slot,
+press a key, then choose Apply. Backspace clears an alternate. The game
+imports v6 layouts and moves any Page keys assigned to fore or aft
+thrust to the vertical axis. Apply saves a separate v7 layout. Custom
+v7 bindings take priority. F8 is reserved for language changes.
+
+COCKPIT
+
+  Left      Attitude, heading and clearance
+  Center    Acceleration in m/s² and a diagram of the firing jets
+  Right     Vertical throttle and fuel gauges
+
+In local flight, click the center screen to toggle the proximity scan.
+It opens automatically near hazards, even with terrain guard off. The
+ring covers 12 directions around the ship. Two bars show hazards above
+and below. White means clear, orange warns of a hazard and red means
+terrain guard is braking.
+
+  Left lever     Drag the throttle or click a mark on its scale.
+                 Scroll over the lever for one percent steps.
+  Center RCS     Drag fore, aft, left or right. Scroll here or hold
+                 the upper or lower half of VERT to rise or descend.
+  Right stick    Pitch and roll. The hat trims up, down and sideways.
+                 Hold the red thumb button to brake. Q and E represent
+                 yaw pedals. The stick has no yaw axis.
+
+NAV lowers the navigation panel. GUARD toggles proximity braking.
+The red BRAKE button cuts thrust and brakes while held. Click MODE or
+scroll over the selector to change modes. The FINE or FULL switch
+sets translation thrust. Scroll over a dimmer to adjust lighting.
+
+EXTERIOR VIEW AND LIVE MAP
+
+Start in the oblique overhead view. Scroll in to move behind the ship.
+The chase camera follows turns, eases into a climb and limits the bank
+of the horizon. A further zoom keeps the engines in view.
+
+Hold the right mouse button and drag sideways to orbit or vertically
+to change elevation. At maximum zoom, orbit toward the nose to inspect
+the cabin windows. Right click without dragging to reset the angle.
+Middle click to return to the original overhead view.
+
+Scroll out to bring north to the top. As the hull shrinks, a white
+triangle takes its place. Keep scrolling to move the center from your
+ship to the full survey. The triangle follows your actual heading and
+position. A ring marks your destination. A line appears only for a valid
+course you have plotted. Settings can hide the line or both cues.
+
+In chase view you can see the entire validated course in the field
+of view. During cruise only the remaining course is drawn. The ship
+blocks the line. Segments behind ridges and structures stay faintly
+visible. A faded line indicates an obstruction in your line of sight.
+Use the chart to check clearance along the flight path.
+
+Drag open terrain with the left button to pan at regional scales.
+At full extent the sheet is fixed. Hover over a dot to read its name
+and range. Middle click or select the lower right reticle to restore
+normal framing. Flight and collision detection continue in this view.
+Press Z to pause local flight and edit the route on the hinged chart.
+During optical transfer the zoom range stays local.
+
+Each display has six keys below it. Hover for the name, then click.
+In local flight the keys run from left to right in this order.
+
+  Left      Stabilize, Flight, Manual, Assist, Guard, Flight controls
+  Center    Thrusters, Proximity, Predict path, Chart, Brief, Systems
+  Right     Fine, Full, Panel dim, Panel brighten, Cabin dim, Cabin brighten
+
+Thrusters returns to the normal center display after a warning clears.
+Proximity keeps the scan visible. Cruise, wind shear and docking reserve
+the displays for the active mission. Their local key rows are disabled.
+
+The side switches marked BRK, DEC and ENG control braking, throttle
+decrease and throttle increase. AST, FCT and RT cycle flight modes,
+toggle prediction and toggle local ray tracing. The three rows of small
+breakers, buttons along the vertical screen edges and JETT handles are
+fixed details. The remaining 37 controls and the center display respond
+in local flight.
+
+FOLDING NAVIGATION PANEL
+
+Press M or select the objective in the overhead view for the brief.
+Use NAV or Z for the chart. Local flight pauses while the panel is out.
+The panel takes 0.54 s to deploy and 0.42 s to stow. Wait for the
+hinges to stop before clicking. Stowing keeps your plotted course.
+
+Drag to pan, scroll to zoom. Click a site to read its record. Where
+available, choose Set destination to change the route. Left bezel keys
+pan and fit the route. On the right use In, Out, Legs, Check and Stow.
+In Legs use the left keys to select a leg and change the selected value.
+Click a parameter to select it. Check shows the profile and restrictions.
+Choose Fly route or press Enter when cleared.
+
+  Backspace      Undo a waypoint       Delete twice    Clear route
+  H              Switch between Terrain follow and High cruise
+  L              Cycle terrain, gas density, crosswind and gravity
+  K              Cycle limited Hermite, quadratic Bezier and Catmull-Rom
+  B              Compare the same fixes under three curve laws
+  Tab            Select the next leg
+  Left, right    Select altitude trim, lateral offset, speed or profile
+  Up, down       Adjust the selected setting
+  Z              Close chart
+
+Environmental layers sample 20 m above ground. Gas exposure depends on
+density and time spent along your actual 3D path. Thin arrows point
+downwind. Ring and diamond contacts are transports and survey drones.
+Opening the chart freezes the scene. The drawn track excludes live
+traffic. Check for crossings before departure.
+
+Hermite smooths heading changes. Quadratic Bezier rounds the inside
+of a turn. Centripetal Catmull-Rom interpolates each fix. Max offset is
+the greatest horizontal distance from a fix to its fitted leg boundary.
+All three share your leg edits and the same safety checks.
+
+In Free flight a cyclone crosses the old freight yard region. In the
+journey the storms follow the chapter forecast. Gravity pulls down and
+wind produces sideways acceleration. Stabilize and Flight counter
+these effects within thruster limits. Manual and Assist leave this
+correction to you. The local clearance sensor reads 30+ beyond 30 m.
+Chart clearance is a conservative estimate for the whole route.
+
+RIFT DRILL
+
+Q and E move the cutter. Up and down change its radius. Left and right
+move the cargo rail. Tab changes the view. Check load and balance limits.
+Enter secures the core.
+
+EAST FLATS
+
+In Beacon Pickup, plot a route through the inner part of the East
+Flats zone. The ship must have room to stop. Check the correction
+allowance on the chart. At least 33 m/s must remain after route costs.
+The plotted time excludes the time you spend collecting the signal.
+
+As the ship stops, the receiver takes over the center display. Use
+lateral, vertical and forward trim to reach the optical link position.
+The dot is the lateral and vertical error. Watch the depth reading too.
+You are aiming for a point 17 m short of the drone. Do not fly into it.
+
+Start with Stabilize and Fine. The ship will cancel released trim.
+In Assist or Manual, counter your drift or hold the brake. T changes
+mode, X changes thrust. In either view the offsets follow the ship.
+
+Stay within 1.2 m of the receiving point at no more than 0.45 m/s.
+Face the relay within 14 degrees and stop rotating. After 1.5 steady
+seconds, the drone climbs clear and the ship returns to its course
+over four seconds. Any interruption resets the capture timer.
+
+Each correction, even braking, uses some of the remaining allowance.
+R retries the transfer. Esc, then Replot course, returns to the chart.
+Training grants 60 m/s for practice and does not spend story resources.
+
+WIND SHEAR AND DOCKING
+
+Press Z or click the center display to enlarge the instrument. Press Z
+again or click the enlarged dial to return to the three displays.
+
+  Wind shear     Use the arrows to offset the amber target against drift.
+                 For the final second, keep the white ring within 3 m
+                 of center and drift speed at or below 1.2 m/s.
+
+  Warm Springs   Use the arrows, RCS or right stick to center the dot.
+                 Wait for the white ring to follow. Both must be within
+                 0.65 m of center. Use VERT or the RCS wheel to change
+                 height. Page Down or Q lowers the target. Page Up or
+                 E raises it.
+                 Hold both heights within 0.30 m and relative speed at
+                 or below 0.20 m/s for 2.5 s. Once locked, press Enter
+                 or click Board passengers to take all six aboard.
+
+DESKTOP SETUP
+
+  macOS Apple silicon    Open Kite.app. MoltenVK is included.
+  Windows x64            Extract the whole folder and run kite.exe.
+  Linux x86-64           Run ./kite in the extracted folder under X11
+                         or XWayland.
+
+Play offline with a keyboard and mouse. Windows and Linux require a Vulkan
+loader and graphics driver. Keep all included files together.
+Sound uses AudioQueue on macOS, waveOut on Windows or the system ALSA
+runtime on Linux. The game can run without an audio output device.
+
+Surface materials from Poly Haven (CC0). Font and library notices included.
