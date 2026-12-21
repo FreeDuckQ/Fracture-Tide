@@ -1,4 +1,4 @@
-FRACTURE TIDE     KITE-07 Pilot's Guide     0.91
+FRACTURE TIDE     KITE-07 Pilot's Guide     0.91.1
 
 Press F8 in menus, flight or missions to switch between English and
 Simplified Chinese. The main and pause menus also offer Language.
