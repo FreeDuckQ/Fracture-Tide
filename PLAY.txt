@@ -1,4 +1,40 @@
-FRACTURE TIDE     KITE-07 Pilot's Guide     0.91.1
+FRACTURE TIDE     0.92     APPROACH     KITE-07B
+
+THE JOURNEY
+Select New journey for the complete mission. M opens the brief. Z opens
+the chart. Add a waypoint between West Cape Mine and Rift Drill, compare
+the curves with B and check clearance before pressing Enter to fly.
+C switches views. Esc pauses. F8 switches languages. Continue resumes
+a saved journey. Rift crossing and Storm crossing are separate trials.
+For a smaller window and lower graphics load, start with the Light
+launcher or use --light. Normal launch restores the standard graphics.
+
+断潮冰原   0.92
+完整任务请选择「新的航程」。按 M 查任务，Z 展开航图，在西岬矿场与钻站
+之间点击添加航点，按 B 比较曲线。检查净空后按回车执行，按 C 切换座舱，
+Esc 暂停，F8 切换语言。有存档时可选「继续航程」。两条试飞各自独立。
+如投影或较旧电脑出现卡顿，可使用 Light 启动。下次正常启动即恢复画质。
+本版使用独立存档目录，可离线运行。
+
+峡谷试飞
+按 F8 切换语言。选择峡谷试飞，装卸时回车切换五倍速。
+装好 320 kg 接头后，航图会展开。可编辑转弯点，回车执行。
+巡航中回车切换倍率，空格接管，C 切换座舱。自动下降后，
+钻站接走整架并取下一根接头。回车打开返航图，再按回车起飞。
+风暴试飞需要按方向键调整配平，使座舱中屏上的标记回到中心。
+手动降落时对准机坪，减速到 6 m/s 以下，按 L 让飞控对准工位。
+
+RIFT CROSSING
+Select Rift crossing. Enter changes the transfer speed between 1x and 5x.
+The chart opens when the 320 kg load is secured. Edit the suggested route
+or press Enter to depart. Enter cycles the cruise rate. Space disengages
+the autopilot. C switches cockpit view. The fixed loading and rig cameras
+can be dismissed by right-dragging. After receipt, Enter opens the return
+chart and Enter again launches. For manual delivery, slow below 6 m/s over
+the pad and use L to align with the rig. In Storm crossing, use the arrow
+keys to trim the dot toward the centre of the cockpit display.
+The two crossings have separate temporary mission state. The other menu
+items below are inherited from the original journey and free flight.
 
 Press F8 in menus, flight or missions to switch between English and
 Simplified Chinese. The main and pause menus also offer Language.
@@ -15,8 +51,8 @@ Tab moves between Done and Key bindings. Click Fine or Full directly.
 The ship illustration changes with the mode. The preview is independent of
 the current attitude.
 
-Two rising notes confirm route engagement. An alert sounds when
-guidance disconnects. Three short notes request manual control. Approach
+Two rising notes confirm route engagement. A buzz means the route
+has disconnected. Three short notes request manual control. Approach
 starts with two short descending notes. The English calls "forty",
 "twenty" and "ten" give height above the pad in feet. The instruments
 still show metres. One sustained tone follows a normal landing. Two
@@ -33,8 +69,7 @@ from mute through 35, 70 and 100 percent. German is the default voice.
 Select British or American to change it. Play sample cycles through
 eight lines per commander. Set Voice volume to zero to mute the crew.
 Frequency changes the pause between remarks. Alerts have priority.
-Commander lines are excerpts from World of Tanks Blitz recordings
-supplied by the team. The game uses 24 lines across three voices.
+The team supplied three bilingual WOTB recordings for these clips.
 
 Own exhaust, Traffic exhaust, Lights & motion and Blowing snow each
 have Off, Reduced and Full settings. Select View drone or View freighter
@@ -309,14 +344,42 @@ again or click the enlarged dial to return to the three displays.
 
 DESKTOP SETUP
 
-  macOS Apple silicon    Open Kite.app. MoltenVK is included.
-  Windows x64            Extract the whole folder and run kite.exe.
-  Linux x86-64           Run ./kite in the extracted folder under X11
-                         or XWayland.
+Extract the entire ZIP to a new folder. Version 0.92 uses its own save
+and control settings. Keep the old installation for earlier journeys.
+The 0.91.1 executable patch only applies to 0.91.
+
+  Windows x64          Intel or AMD 64-bit PCs. Run kite.exe.
+  Windows ARM64        Windows on Arm. Run kite.exe.
+  Windows x86          32-bit Windows only. Run kite.exe.
+  macOS Universal      macOS 12 or later on Apple silicon or Intel.
+                       Open Approach.app. MoltenVK is included.
+  Linux x86-64         glibc 2.27 or later and X11 or XWayland.
+                       Run ./kite in the extracted folder.
+
+For Light mode, open Light.cmd on Windows, Light.command on macOS
+or run ./Light.sh on Linux. This starts a 1120 by 700 window with
+multisampling and local ray tracing off. The normal launcher restores
+the standard settings. Both modes share your 0.92 journey.
 
 Play offline with a keyboard and mouse. Windows and Linux require a Vulkan
-loader and graphics driver. Keep all included files together.
-Sound uses AudioQueue on macOS, waveOut on Windows or the system ALSA
-runtime on Linux. The game can run without an audio output device.
+loader and graphics driver matching the program architecture. Keep all
+included files together. Sound uses AudioQueue on macOS, waveOut on Windows
+or the system ALSA runtime on Linux. You can play without an audio device.
+Windows builds are unsigned. The Mac app is ad hoc signed and unnotarized.
 
+安装与升级
+
+请将完整压缩包解压到新目录。0.92 的进度和键位独立保存，如需继续旧航程，
+请保留旧版本。Windows 运行 kite.exe，Mac 打开 Approach.app，
+Linux 在游戏目录运行 ./kite。Windows 和 Linux 需要对应架构的 Vulkan
+驱动。轻量模式和标准模式共用本版存档。
+
+Windows 轻量模式用 Light.cmd，Mac 用 Light.command，Linux 用 ./Light.sh。
+轻量模式窗口为 1120 × 700，关闭多重采样和局部光追。正常启动可恢复标准画质。
+
+CREDITS
+
+Fracture Tide Team
 Surface materials from Poly Haven (CC0). Font and library notices included.
+Flight calls adapted from a Boeing alert compilation supplied by the team.
+Commander lines are from recordings of World of Tanks Blitz.
