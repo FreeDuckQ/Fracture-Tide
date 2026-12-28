@@ -1,4 +1,9 @@
-FRACTURE TIDE     0.92     APPROACH     KITE-07B
+FRACTURE TIDE     APPROACH     KITE-07B
+
+Windows x64 0.92.1     Other platforms 0.92
+This update keeps 0.92 saves and keys. Open Diagnostics.cmd on Windows
+x64 to check the selected GPU, startup time and frame times. Four short
+flights write performance.txt locally without saving your journey.
 
 THE JOURNEY
 Select New journey for the complete mission. M opens the brief. Z opens
@@ -9,12 +14,17 @@ a saved journey. Rift crossing and Storm crossing are separate trials.
 For a smaller window and lower graphics load, start with the Light
 launcher or use --light. Normal launch restores the standard graphics.
 
-断潮冰原   0.92
+断潮冰原   进近
+Windows x64 更新至 0.92.1，其余平台沿用 0.92。
+双击 Windows x64 版的 Diagnostics.cmd 进行四段自动试飞。
+请保持窗口可见，结束后在 performance.txt 查看所用显卡、启动耗时和帧时间。
+诊断只在本地写入记录，不保存航程。
+
 完整任务请选择「新的航程」。按 M 查任务，Z 展开航图，在西岬矿场与钻站
 之间点击添加航点，按 B 比较曲线。检查净空后按回车执行，按 C 切换座舱，
 Esc 暂停，F8 切换语言。有存档时可选「继续航程」。两条试飞各自独立。
 如投影或较旧电脑出现卡顿，可使用 Light 启动。下次正常启动即恢复画质。
-本版使用独立存档目录，可离线运行。
+0.92.1 与 0.92 共用进度和键位，可离线运行。
 
 峡谷试飞
 按 F8 切换语言。选择峡谷试飞，装卸时回车切换五倍速。
@@ -346,7 +356,9 @@ DESKTOP SETUP
 
 Extract the entire ZIP to a new folder. Version 0.92 uses its own save
 and control settings. Keep the old installation for earlier journeys.
-The 0.91.1 executable patch only applies to 0.91.
+The 0.92.1 patch applies only to 0.92 for Windows x64. Close the game,
+back up the folder, then copy the four files into the folder that holds
+kite.exe. Keep the existing game data. Other platforms need no update.
 
   Windows x64          Intel or AMD 64-bit PCs. Run kite.exe.
   Windows ARM64        Windows on Arm. Run kite.exe.
@@ -368,6 +380,9 @@ or the system ALSA runtime on Linux. You can play without an audio device.
 Windows builds are unsigned. The Mac app is ad hoc signed and unnotarized.
 
 安装与升级
+
+0.92.1 补丁只适用于 Windows x64 的 0.92。先退出游戏，备份原文件夹，
+再将补丁内四个文件复制到原 kite.exe 所在目录并覆盖。其余平台无需更新。
 
 请将完整压缩包解压到新目录。0.92 的进度和键位独立保存，如需继续旧航程，
 请保留旧版本。Windows 运行 kite.exe，Mac 打开 Approach.app，

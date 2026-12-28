@@ -1,6 +1,6 @@
 # Fracture Tide · 断潮冰原
 
-[**Download 0.92 · 下载进近版**](https://github.com/FreeDuckQ/Fracture-Tide/releases/tag/v0.92)　[Flight guide · 操作手册](PLAY.txt)　[SHA-256](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92/SHA256SUMS.txt)
+[**Download 0.92.1 · 下载进近版**](https://github.com/FreeDuckQ/Fracture-Tide/releases/tag/v0.92.1)　[Flight guide · 操作手册](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92.1/PLAY.txt)　[SHA-256](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92.1/SHA256SUMS.txt)
 
 ![KITE-07B on the landing pad at West Cape Mine, with a black hole rising above the ice cliffs](https://raw.githubusercontent.com/FreeDuckQ/Fracture-Tide/341af70164fe5d2603a2a4199c7d3d5032e0b5c9/flight.png)
 
@@ -10,17 +10,21 @@ An icequake has cut the cable at West Cape Mine. Fly the KITE-07B through the ri
 
 ## Play offline · 离线游玩
 
-Download one ZIP and extract it to a new folder. **0.92 uses a separate save.** Keep the previous version to finish an older journey.
+**Windows x64 0.92.1** · [Patch from 0.92 · 升级补丁](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92.1/Fracture-Tide-0.92-to-0.92.1-Win-x64-Patch.zip)
 
-选一个完整包，解压到新目录。**0.92 单独存档。** 想继续之前的航程，请保留旧版。按 **F8** 切换中英文。
+For a new installation, choose a full ZIP below and extract it to a new folder. Windows x64 now prefers a discrete GPU and reuses 0.92 saves and controls. Other platforms stay on 0.92.
+
+首次安装请从下表选择完整包并解压到新目录。Windows x64 版优先使用独显，沿用 0.92 的存档和键位。原有 Windows x64 版 0.92 玩家可下载补丁，退出游戏并备份后，将四个文件覆盖到原 `kite.exe` 所在目录。其他平台沿用 0.92。按 **F8** 切换中英文。
 
 | System · 系统 | Download · 下载 | Launch · 启动 |
 | --- | --- | --- |
-| Windows · Intel / AMD 64-bit | [Windows x64](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92/Fracture-Tide-0.92-Win-x64.zip) | `kite.exe` |
-| Windows on Arm | [Windows ARM64](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92/Fracture-Tide-0.92-Win-arm64.zip) | `kite.exe` |
-| Mac · Apple silicon / Intel | [macOS Universal](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92/Fracture-Tide-0.92-Mac-Universal.zip) | `Approach.app` |
-| Linux · x86-64 | [Linux x64](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92/Fracture-Tide-0.92-Linux-x64.zip) | `./kite` |
-| Windows · 32-bit (x86) | [Windows x86](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92/Fracture-Tide-0.92-Win-x86.zip) | `kite.exe` |
+| Windows · Intel / AMD 64-bit | [Windows x64](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92.1/Fracture-Tide-0.92.1-Win-x64.zip) | `kite.exe` |
+| Windows on Arm | [Windows ARM64](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92.1/Fracture-Tide-0.92-Win-arm64.zip) | `kite.exe` |
+| Mac · Apple silicon / Intel | [macOS Universal](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92.1/Fracture-Tide-0.92-Mac-Universal.zip) | `Approach.app` |
+| Linux · x86-64 | [Linux x64](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92.1/Fracture-Tide-0.92-Linux-x64.zip) | `./kite` |
+| Windows · 32-bit (x86) | [Windows x86](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92.1/Fracture-Tide-0.92-Win-x86.zip) | `kite.exe` |
+
+**Windows x64**　Run `Diagnostics.cmd` to record startup time, GPU selection and frame times in `performance.txt`. 双击 `Diagnostics.cmd` 自动试飞四次，显卡和帧时间记录仅保存在本机。
 
 **Light mode · 轻量模式**　Use `Light.cmd` on Windows, `Light.command` on Mac or `./Light.sh` on Linux. 帧率较低时可用轻量模式，进度与标准模式共用。
 
@@ -54,7 +58,7 @@ Move one waypoint and compare the minimum clearance of three curves through the 
 
 Play offline with a keyboard and mouse. Windows and Linux need a Vulkan driver for the selected architecture. Linux also requires glibc 2.27 or later and X11 or XWayland. The Mac app includes MoltenVK and requires macOS 12 or later.
 
-The Mac build was tested on Apple silicon, with Rosetta for the Intel version. It is locally signed without Apple notarization. Windows builds are unsigned. Windows and Linux builds were cross-compiled and checked for dependencies. Hardware testing on those platforms is pending.
+The Mac build was tested on Apple silicon, with Rosetta for the Intel version. It is locally signed without Apple notarization. Windows builds are unsigned. Windows x64 passed 72 automated tests and scripted flights under Wine. Native Windows and Linux hardware testing is pending.
 
 In **Settings**, choose a German, British or American commander. Set **Voice volume** to zero to keep **Flight alerts** on while muting the commander. Spoken approach heights are in feet. The instruments show metres.
 
