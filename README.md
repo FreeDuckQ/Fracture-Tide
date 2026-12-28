@@ -2,7 +2,7 @@
 
 [**Download 0.92 · 下载进近版**](https://github.com/FreeDuckQ/Fracture-Tide/releases/tag/v0.92)　[Flight guide · 操作手册](PLAY.txt)　[SHA-256](https://github.com/FreeDuckQ/Fracture-Tide/releases/download/v0.92/SHA256SUMS.txt)
 
-![KITE-07B on the landing pad at West Cape Mine, with a black hole rising above the ice cliffs](flight.png)
+![KITE-07B on the landing pad at West Cape Mine, with a black hole rising above the ice cliffs](https://raw.githubusercontent.com/FreeDuckQ/Fracture-Tide/341af70164fe5d2603a2a4199c7d3d5032e0b5c9/flight.png)
 
 An icequake has cut the cable at West Cape Mine. Fly the KITE-07B through the rift, recover an ice core and get six passengers to the last ferry.
 
